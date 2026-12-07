@@ -38,3 +38,7 @@ Collected UI/UX questions to resolve systematically during the design phase (aft
 ## Validation & data entry
 
 - How rendszám / alvázszám format validation errors are presented.
+
+## Assessment component
+
+- The reusable assessment building blocks and how they compose into wizards (shared UX, conditional chaining).

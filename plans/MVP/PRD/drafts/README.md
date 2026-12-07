@@ -16,6 +16,7 @@ Status: draft. These files are the **source of truth** for the written spec; the
 7. [Flows](07-flows.md) — Register vehicle, Login, Disposal.
 8. [Remaining decisions](08-remaining-decisions.md) — open PRD items.
 9. [Design questions](09-design-questions.md) — collected for the design phase.
+10. [Feature ideas](10-feature-ideas.md) — future backlog (all OOS).
 
 ## Conventions
 

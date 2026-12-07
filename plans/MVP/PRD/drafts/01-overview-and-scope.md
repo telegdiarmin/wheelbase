@@ -4,6 +4,22 @@
 
 A platform where users manage the entire lifecycle of their vehicles, focused on the Hungarian environment and its process flows (documents, deadlines, events).
 
+## Information schema (main parts)
+
+One set of views works for **both** the all-vehicles and a single-vehicle scope, switched by a top-level **vehicle scope selector** (All vehicles / a specific vehicle).
+
+- The selector sits above the content and changes the app's scope entirely.
+- Each vehicle has a **visual identity**: an icon/emoji the user picks (photo upload is a future feature).
+- Pending vehicles are visually distinct in the selector (name + "pending" badge; no forgalmi identity yet).
+
+Views (the same regardless of scope):
+
+- **Dashboard** — status overview (OK/warning/error), upcoming events, notifications.
+- **Timeline** — events over time.
+- **Documents**, **Issues**, **Consumables** — lists.
+- **Odometer** — readings.
+- **Settings** and **Search**.
+
 ## Product characteristics
 
 - Web-based, installable as a PWA.
@@ -41,6 +57,7 @@ A platform where users manage the entire lifecycle of their vehicles, focused on
 
 ## Notes
 
+- **Cost** can be recorded on every object (events, documents, issues, consumables) as informational data — not systematically processed. MVP is HUF only, with multi-currency (e.g. EUR) prepared for the future.
 - Architectural decisions are deliberately deferred where they are not needed to define behavior (e.g. sharing identity fields between *forgalmi engedély* and *törzskönyv*).
 - Auth approach and the notification/alerting service implementation are deferred to the TAR.
 - Design-level decisions (notification UX, timeline rendering, etc.) are collected in [Design questions](09-design-questions.md).

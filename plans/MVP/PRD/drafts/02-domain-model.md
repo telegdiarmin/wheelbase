@@ -11,7 +11,7 @@ Entities and their relationships. Garage and multi-user sharing are `OOS (MVP)` 
 
 ## Vehicle
 
-- Properties: type (Car / Motorcycle), **display name (required)**, description, owner.
+- Properties: type (Car / Motorcycle), **display name (required)**, icon/emoji (visual identity; photo upload is future), description, owner.
 - Actions: add (via Register vehicle wizard), edit, archive, restore, hard delete.
 - A vehicle must have an owner user.
 - A vehicle's identity (make, VIN, specs) is defined by its registration certificate.
@@ -31,7 +31,7 @@ A vehicle is in one of three lifecycle states, independent of its operational he
 
 ## Event
 
-- Properties: type, name, description, vehicle, appointment date (scheduled events), date (after-the-fact events), owner, previous owner (purchase/gift), next owner (gift/sell), location, destination (towing), cost (informational), result (origin check / MOT / inspection: pass/fail), issues (service).
+- Properties: type, name, description, notes, vehicle, appointment date (scheduled events), date (after-the-fact events), owner, previous owner (purchase/gift), next owner (gift/sell), location, destination (towing), contractor (who performed the work), cost (informational), odometer reading (workshop events), result (validity check / MOT / inspection: pass/fail), issues (service).
 - Status for scheduled events: **scheduled → done / missed / cancelled** — see [Events](03-events.md).
 - Actions: add, view, edit, archive, restore, hard delete.
 - Events are log entries in a vehicle's history and cover the whole lifecycle.
@@ -45,7 +45,7 @@ A vehicle is in one of three lifecycle states, independent of its operational he
 
 ## Issue
 
-- Properties: name, description, vehicle, date detected, severity (low / medium / high), affected part (engine, suspension, tires, exhaust, bodywork, steering, brakes, transmission, unknown).
+- Properties: name, description, vehicle, date detected, severity (low / medium / high), affected part (engine, suspension, tires, exhaust, bodywork, steering, brakes, transmission, interior, unknown).
 - Severity: **low** = aesthetic or does not prevent sustained use (no roadworthiness impact); **medium** = affects mechanical systems, fix soon; **high** = risks safe operation, immediate action.
 - Actions: add, view, edit, archive.
 - Linked to a vehicle and/or a service event; pending while the event is scheduled.

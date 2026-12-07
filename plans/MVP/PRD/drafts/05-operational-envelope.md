@@ -21,7 +21,7 @@ A **pending** vehicle (acquired, registration not yet complete) is inside the en
 
 - The user's driver's license expires within 30 days, **or**
 - A vehicle document expires within 30 days, **or**
-- A roadworthiness-relevant scheduled event (origin check, registration, MOT) has been **missed**, **or**
+- A roadworthiness-relevant scheduled event (validity check, registration, MOT) has been **missed**, **or**
 - The vehicle has a **medium** severity issue.
 
 ### Error — any of:

@@ -1,36 +1,17 @@
 # 8. Remaining Decisions
 
-Open PRD-level items (behavior, not UI).
+PRD-level decisions are resolved. Remaining items are design-phase and TAR.
 
-## 1. Which events get a guided wizard
+## Resolved in this pass
 
-Confirmed as wizards:
-
-- Register vehicle
-- Disposal (sell / gift)
-- MOT ("műszaki vizsga") — because it affects the registration certificate.
-
-Collected for decision (wizard vs simple form):
-
-- Purchase
-- Gift (incoming / outgoing)
-- Sell
-- Origin check ("eredetvizsga")
-- Registration ("átírás") — note: already part of the Register wizard; standalone?
-- Administrative procedure
-- Accident
-- Breakdown
-- Towing
-- Inspection (general)
-- Service
-- Custom
-
-## 2. Lead-time scope (minor)
-
-The default 30-day lead time is user-configurable. Is it a **global** setting or **per-document**?
+- Custom events: **no assessment** in the MVP (cost, odometer, notes, contractor are general event fields, not assessment fields).
 
 ## Deferred to TAR
 
 - Auth approach (own solution vs auth provider).
 - Notification/alerting service implementation (scheduling / cron / delivery).
 - PWA push notifications (future).
+
+## Design phase
+
+- See [Design questions](09-design-questions.md).

@@ -9,7 +9,7 @@
 ## Lead time
 
 - Default **30 days** before expiration.
-- User-configurable to an arbitrary value; scope (global vs per-document) is TBD — see [Remaining decisions](08-remaining-decisions.md).
+- The user can override it **per document** with an arbitrary value.
 
 ## Scheduled-event prompts
 
