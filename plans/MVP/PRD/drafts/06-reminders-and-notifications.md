@@ -22,6 +22,18 @@
 
 - When an event-linked document approaches expiry, the reminder directs the user to **schedule/add a new event** that extends validity (not to edit the document) — see [Documents & deadlines](04-documents-and-deadlines.md).
 
+## Reminder actions
+
+When a reminder fires, it offers the corresponding action if one exists:
+
+| Reminder source | Offered action |
+|---|---|
+| Consumable due | schedule a **Service** event |
+| Forgalmi (MOT) about to expire | schedule a **MOT** check |
+| KGFB about to expire | warn only — file new insurance, then add the document |
+| Tax (gépjárműadó) | warn only — pay, then add the document |
+| Driver's license / passes | warn only — renew, then add the document |
+
 ## Odometer reminders
 
 - Prompt for a reading on the last day of each month.

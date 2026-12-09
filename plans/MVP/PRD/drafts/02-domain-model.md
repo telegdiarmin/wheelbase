@@ -31,7 +31,8 @@ A vehicle is in one of three lifecycle states, independent of its operational he
 
 ## Event
 
-- Properties: type, name, description, notes, vehicle, appointment date (scheduled events), date (after-the-fact events), owner, previous owner (purchase/gift), next owner (gift/sell), location, destination (towing), contractor (who performed the work), cost (informational), odometer reading (workshop events), result (validity check / MOT / inspection: pass/fail), issues (service).
+- Properties: type, name, description, notes, vehicle, appointment date (scheduled events), date (after-the-fact events), owner, previous owner (purchase/gift), next owner (gift/sell), location, destination (towing), contractor (who performed the work — can be the user), cost (informational), odometer reading (workshop events), issues (service).
+- The **outcome** (result + documents) is captured by the assessment, not as event fields — see [Events](03-events.md).
 - Status for scheduled events: **scheduled → done / missed / cancelled** — see [Events](03-events.md).
 - Actions: add, view, edit, archive, restore, hard delete.
 - Events are log entries in a vehicle's history and cover the whole lifecycle.
@@ -67,7 +68,15 @@ A vehicle is in one of three lifecycle states, independent of its operational he
 - The app prompts for a reading on the last day of the month.
 - Intermittent readings are always possible anytime.
 - A missed month stays as an alert until dismissed or a reading is added.
+- The current (latest) reading is shown on the dashboard.
 - Feeds distance-based consumable intervals.
+
+### Validation
+
+- Every reading (new **or edited**) is validated for monotonic increase: `previous ≤ value ≤ next` (by date). Out-of-bounds → rejected with a clear message.
+- Editing a service event's reading recomputes that consumable's distance-based "due at" (no cascade).
+- A conflict-resolution UI for the rare case of correcting a chain of readings is deferred — see [Feature ideas](10-feature-ideas.md).
+- **Soft outlier guard**: once enough history exists (≈3 readings), warn when a new reading's increment is implausible relative to the recent trend (e.g. a factor-of-10 jump). A dismissible warning, not a block; the trend is time-normalized (km/day) over an adaptive rolling window, so a genuine usage change re-baselines instead of nagging. Algorithm details are implementation.
 
 ## Relationships (summary)
 

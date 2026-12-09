@@ -37,6 +37,8 @@ Items marked **(suggested)** came from the product owner; the rest are additions
 ## Analytics & reporting
 
 - **Charts & reports** — maintenance history, cost trends, mileage over time.
+- **Odometer history graph** — a line chart of all readings over time (each datapoint a reading).
+- **Conflict-resolution UI for readings** — for the rare case where correcting a reading requires changing a chain of readings (e.g. an extreme typo), a UI listing the affected events to correct together. Simple edit-with-monotonic-validation is already in the MVP.
 - **Trip / route log** — mileage and trip logging (useful for tax deduction).
 
 ## Platform
